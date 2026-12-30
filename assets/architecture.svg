@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="100%">
+  <defs>
+    <style>
+      .flow-cyan { stroke-dasharray: 10 22; animation: moveRight 1.4s linear infinite; }
+      .flow-green { stroke-dasharray: 10 22; animation: moveLeft 1.4s linear infinite; }
+      @keyframes moveRight { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+      @keyframes moveLeft { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 32; } }
+      .title { fill: #E6FBFF; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; }
+      .sub { fill: #8BA8C2; font-family: monospace; font-size: 10.5px; }
+      .tag { fill: #5E8BA8; font-family: monospace; font-size: 9px; font-weight: 600; }
+    </style>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0E2235" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="920" height="270" rx="14" fill="#060B12" />
+  <rect width="920" height="270" rx="14" fill="url(#grid)" opacity="0.7" />
+  <rect x="1" y="1" width="918" height="268" rx="14" fill="none" stroke="#163850" stroke-width="1.5" />
+
+  
+  <path d="M 245 120 H 295 V 52 H 348" fill="none" stroke="#14445C" stroke-width="2" />
+  <path d="M 245 150 H 295 V 218 H 348" fill="none" stroke="#14445C" stroke-width="2" />
+  <line x1="245" y1="130" x2="348" y2="130" stroke="#14445C" stroke-width="2" />
+  <line x1="247" y1="140" x2="350" y2="140" stroke="#14445C" stroke-width="2" />
+  <line x1="570" y1="130" x2="673" y2="130" stroke="#14445C" stroke-width="2" />
+  <line x1="572" y1="140" x2="675" y2="140" stroke="#14445C" stroke-width="2" />
+
+  
+  <path d="M 245 120 H 295 V 52 H 348" fill="none" stroke="#00E5FF" stroke-width="2.2" class="flow-cyan" />
+  <path d="M 245 150 H 295 V 218 H 348" fill="none" stroke="#00E5FF" stroke-width="2.2" class="flow-cyan" />
+  <line x1="245" y1="130" x2="348" y2="130" stroke="#00E5FF" stroke-width="2.2" class="flow-cyan" />
+  <line x1="247" y1="140" x2="350" y2="140" stroke="#46EB82" stroke-width="2.2" class="flow-green" />
+  <line x1="570" y1="130" x2="673" y2="130" stroke="#00E5FF" stroke-width="2.2" class="flow-cyan" />
+  <line x1="572" y1="140" x2="675" y2="140" stroke="#46EB82" stroke-width="2.2" class="flow-green" />
+
+  
+  <polygon points="349,52 341,48 341,56" fill="#00E5FF" />
+  <polygon points="349,218 341,214 341,222" fill="#00E5FF" />
+  <polygon points="349,130 341,126 341,134" fill="#00E5FF" />
+  <polygon points="246,140 254,136 254,144" fill="#46EB82" />
+  <polygon points="674,130 666,126 666,134" fill="#00E5FF" />
+  <polygon points="571,140 579,136 579,144" fill="#46EB82" />
+
+  
+  <text x="297" y="123" text-anchor="middle" class="tag">CMD</text>
+  <text x="297" y="153" text-anchor="middle" class="tag">LOG</text>
+  <text x="622" y="123" text-anchor="middle" class="tag">FLASH</text>
+  <text x="622" y="153" text-anchor="middle" class="tag">SERIAL</text>
+
+  
+  <rect x="35" y="95" width="210" height="80" rx="12" fill="#0D1928" stroke="#00D7CD" stroke-width="1.8" />
+  <circle cx="245" cy="120" r="3" fill="#00E5FF" />
+  <circle cx="245" cy="130" r="3" fill="#00E5FF" />
+  <circle cx="245" cy="140" r="3" fill="#46EB82" />
+  <circle cx="245" cy="150" r="3" fill="#00E5FF" />
+  <text x="140" y="131" text-anchor="middle" class="title">ARES IDE Frontend</text>
+  <text x="140" y="152" text-anchor="middle" class="sub">Rust + egui / eframe</text>
+
+  
+  <rect x="350" y="20" width="220" height="64" rx="10" fill="#0D1928" stroke="#38BDF8" stroke-width="1.5" />
+  <circle cx="350" cy="52" r="3" fill="#00E5FF" />
+  <text x="460" y="48" text-anchor="middle" class="title">3D Pinout &amp; LED Sim</text>
+  <text x="460" y="67" text-anchor="middle" class="sub">src/pinout.rs</text>
+
+  
+  <rect x="350" y="103" width="220" height="64" rx="10" fill="#0D1928" stroke="#F57332" stroke-width="1.5" />
+  <circle cx="350" cy="130" r="3" fill="#00E5FF" />
+  <circle cx="350" cy="140" r="3" fill="#46EB82" />
+  <circle cx="570" cy="130" r="3" fill="#00E5FF" />
+  <circle cx="570" cy="140" r="3" fill="#46EB82" />
+  <text x="460" y="131" text-anchor="middle" class="title">arduino-cli Backend</text>
+  <text x="460" y="150" text-anchor="middle" class="sub">Background Threads</text>
+
+  
+  <rect x="350" y="186" width="220" height="64" rx="10" fill="#0D1928" stroke="#46EB82" stroke-width="1.5" />
+  <circle cx="350" cy="218" r="3" fill="#00E5FF" />
+  <text x="460" y="214" text-anchor="middle" class="title">Live Oscilloscope</text>
+  <text x="460" y="233" text-anchor="middle" class="sub">src/scope.rs</text>
+
+  
+  <rect x="675" y="95" width="210" height="80" rx="12" fill="#0D1928" stroke="#3791FF" stroke-width="1.8" />
+  <circle cx="675" cy="130" r="3" fill="#00E5FF" />
+  <circle cx="675" cy="140" r="3" fill="#46EB82" />
+  <text x="780" y="131" text-anchor="middle" class="title">Connected Hardware</text>
+  <text x="780" y="152" text-anchor="middle" class="sub">Arduino • ESP32 • STM32</text>
+</svg>
